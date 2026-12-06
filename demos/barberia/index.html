@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barbería Don Corte | Reserva tu cita</title>
+<meta name="description" content="Cortes clásicos, degradados y barba. Reserva tu cita por WhatsApp.">
+<style>
+:root{--negro:#0e0e0e;--dorado:#c9a24b;--gris:#1a1a1a;--blanco:#f5f2ea}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,sans-serif;background:var(--negro);color:var(--blanco);line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;padding:1rem 5vw}
+header strong{letter-spacing:.2em;text-transform:uppercase;color:var(--dorado)}
+header a{color:var(--blanco);text-decoration:none;font-size:.9rem}
+.hero{padding:16vh 5vw 12vh;text-align:center;background:radial-gradient(circle at 50% 0,#2a2412,var(--negro) 60%)}
+.hero h1{font-size:clamp(2.4rem,7vw,5rem);text-transform:uppercase;letter-spacing:.05em;line-height:1.05}
+.hero h1 em{color:var(--dorado);font-style:normal}
+.hero p{margin:1.2rem auto 2rem;max-width:44ch;opacity:.8}
+.btn{display:inline-block;background:var(--dorado);color:var(--negro);padding:.9rem 1.8rem;font-weight:700;text-decoration:none;text-transform:uppercase;letter-spacing:.08em}
+section{padding:8vh 5vw;max-width:900px;margin:auto}
+h2{text-transform:uppercase;letter-spacing:.15em;color:var(--dorado);font-size:1rem;margin-bottom:1.5rem}
+.lista div{display:flex;justify-content:space-between;padding:1rem 0;border-bottom:1px solid #fff2}
+.lista b{font-size:1.1rem}
+.lista small{display:block;opacity:.6}
+.lista span{color:var(--dorado);font-weight:700}
+.horas{background:var(--gris);padding:2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem}
+footer{text-align:center;padding:2rem;opacity:.5;font-size:.85rem}
+</style>
+</head>
+<body>
+<header><strong>Don Corte</strong><a href="#reservar">Reservar</a></header>
+<div class="hero">
+  <h1>Un buen corte<br>cambia <em>todo</em></h1>
+  <p>Barbería clásica en el norte de Quito. Sin esperas: reserva tu hora y llega directo a la silla.</p>
+  <a class="btn" href="https://wa.me/593900000000?text=Hola,%20quiero%20reservar%20una%20cita" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+</div>
+<section>
+  <h2>Servicios y precios</h2>
+  <div class="lista">
+    <div><div><b>Corte clásico</b><small>Tijera o máquina, con acabado a navaja</small></div><span>$6</span></div>
+    <div><div><b>Degradado</b><small>Fade bajo, medio o alto</small></div><span>$8</span></div>
+    <div><div><b>Barba</b><small>Perfilado y toalla caliente</small></div><span>$5</span></div>
+    <div><div><b>Corte + barba</b><small>El combo más pedido</small></div><span>$11</span></div>
+    <div><div><b>Corte infantil</b><small>Hasta 12 años</small></div><span>$5</span></div>
+  </div>
+</section>
+<section id="reservar">
+  <h2>Horario y ubicación</h2>
+  <div class="horas">
+    <div><b>Martes a sábado</b><br>9:00 a 19:00</div>
+    <div><b>Domingo</b><br>10:00 a 15:00</div>
+    <div><b>Dirección</b><br>Av. República y Eloy Alfaro<br>Quito</div>
+  </div>
+</section>
+<footer>Sitio de demostración. Datos de ejemplo.</footer>
+</body>
+</html>

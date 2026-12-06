@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moda Aurora | Ropa y accesorios</title>
+<meta name="description" content="Ropa y accesorios con envíos a todo el Ecuador. Compra por WhatsApp.">
+<style>
+:root{--rosa:#e8577d;--oscuro:#22202a;--suave:#fdf1f4}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,sans-serif;color:var(--oscuro);line-height:1.5}
+header{display:flex;justify-content:space-between;align-items:center;padding:1rem 5vw;border-bottom:1px solid #0001}
+header strong{font-size:1.4rem;color:var(--rosa)}
+header a{text-decoration:none;color:var(--oscuro);font-size:.95rem}
+.hero{background:var(--suave);padding:10vh 5vw;text-align:center}
+.hero h1{font-size:clamp(2rem,6vw,3.6rem);max-width:18ch;margin:0 auto 1rem}
+.hero p{margin-bottom:1.8rem;opacity:.75}
+.btn{display:inline-block;background:var(--rosa);color:#fff;padding:.85rem 1.6rem;border-radius:8px;text-decoration:none;font-weight:600}
+.envio{background:var(--oscuro);color:#fff;text-align:center;padding:.6rem;font-size:.9rem}
+section{padding:8vh 5vw;max-width:1100px;margin:auto}
+h2{font-size:1.8rem;margin-bottom:1.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.2rem}
+.prod{border:1px solid #0001;border-radius:12px;overflow:hidden}
+.img{aspect-ratio:1;display:grid;place-items:center;font-size:3.5rem}
+.prod div.t{padding:1rem}
+.prod b{display:block}
+.prod .precio{color:var(--rosa);font-weight:700;margin:.2rem 0 .8rem}
+.prod a{display:block;text-align:center;border:1px solid var(--oscuro);border-radius:8px;padding:.5rem;text-decoration:none;color:var(--oscuro);font-size:.9rem}
+.prod a:hover{background:var(--oscuro);color:#fff}
+footer{background:var(--oscuro);color:#fff;text-align:center;padding:2rem;font-size:.9rem;opacity:.9}
+</style>
+</head>
+<body>
+<div class="envio">Envíos a todo el Ecuador en 2 a 4 días</div>
+<header><strong>Moda Aurora</strong><a href="#catalogo">Catálogo</a></header>
+<div class="hero">
+  <h1>Ropa que te hace sentir bien</h1>
+  <p>Nueva colección con precios que sí puedes pagar.</p>
+  <a class="btn" href="#catalogo">Ver catálogo</a>
+</div>
+<section id="catalogo">
+  <h2>Lo más vendido</h2>
+  <div class="grid">
+    <div class="prod"><div class="img" style="background:#fde3ea">👗</div><div class="t"><b>Vestido floral</b><div class="precio">$24.90</div><a href="https://wa.me/593900000000?text=Quiero%20el%20vestido%20floral" target="_blank" rel="noopener">Comprar por WhatsApp</a></div></div>
+    <div class="prod"><div class="img" style="background:#e3eefd">👖</div><div class="t"><b>Jean tiro alto</b><div class="precio">$29.90</div><a href="https://wa.me/593900000000?text=Quiero%20el%20jean%20tiro%20alto" target="_blank" rel="noopener">Comprar por WhatsApp</a></div></div>
+    <div class="prod"><div class="img" style="background:#fdf3e3">👜</div><div class="t"><b>Bolso de cuero</b><div class="precio">$34.00</div><a href="https://wa.me/593900000000?text=Quiero%20el%20bolso%20de%20cuero" target="_blank" rel="noopener">Comprar por WhatsApp</a></div></div>
+    <div class="prod"><div class="img" style="background:#e6f7e9">👚</div><div class="t"><b>Blusa lino</b><div class="precio">$18.50</div><a href="https://wa.me/593900000000?text=Quiero%20la%20blusa%20lino" target="_blank" rel="noopener">Comprar por WhatsApp</a></div></div>
+  </div>
+</section>
+<footer>Sitio de demostración. Datos de ejemplo.</footer>
+</body>
+</html>
