@@ -12,7 +12,7 @@ Generar ingresos en 1 a 2 meses vendiendo páginas web a negocios de Ecuador, y 
 |------|-------------|---------|--------|
 | 1 | Base: GitHub, primer repositorio y lo básico de Claude Code | 1 | Hecho |
 | 2 | Portafolio: 3 webs de ejemplo (restaurante, barbería, tienda) | 2 y 3 | Hecho |
-| 3 | Clientes: mensajes, precios y guion de venta | 3 a 6 | Pendiente |
+| 3 | Clientes: mensajes, precios y guion de venta (carpeta `ventas/`) | 3 a 6 | Materiales listos |
 | 4 | Segunda fuente de ingresos (contenido o plantillas) | 5 a 8 | Opcional |
 
 ## Estructura
