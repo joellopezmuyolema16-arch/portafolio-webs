@@ -18,7 +18,7 @@ Generar ingresos en 1 a 2 meses vendiendo páginas web a negocios de Ecuador, y 
 ## Estructura
 
 ```
-demos/
+docs/
   restaurante/   web de ejemplo para un restaurante
   barberia/      web de ejemplo para una barbería
   tienda/        web de ejemplo para una tienda
