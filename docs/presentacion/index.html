@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anderson López | Páginas web para negocios en Ecuador</title>
+<meta name="description" content="Páginas web para negocios locales de Ecuador. Desde $80, lista en 3 días, con botón de WhatsApp.">
+<style>
+:root{--azul:#0f3d5e;--verde:#1fa971;--suave:#f3f7fa;--tinta:#16222b}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,sans-serif;color:var(--tinta);line-height:1.6}
+header{padding:1rem 5vw;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #0001}
+header strong{color:var(--azul)}
+.btn{display:inline-block;background:var(--verde);color:#fff;padding:.9rem 1.6rem;border-radius:10px;text-decoration:none;font-weight:700}
+.hero{background:var(--azul);color:#fff;padding:12vh 5vw;text-align:center}
+.hero h1{font-size:clamp(2rem,6vw,3.6rem);max-width:20ch;margin:0 auto 1rem;line-height:1.1}
+.hero p{max-width:48ch;margin:0 auto 2rem;opacity:.9}
+section{padding:8vh 5vw;max-width:1000px;margin:auto}
+h2{color:var(--azul);font-size:1.8rem;margin-bottom:1.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.card{background:var(--suave);border-radius:14px;padding:1.4rem}
+.card b{display:block;font-size:1.1rem;margin-bottom:.3rem}
+.precio{font-size:2rem;color:var(--azul);font-weight:800}
+.demos a{display:block;border:1px solid #0002;border-radius:12px;padding:1rem;margin-bottom:.8rem;text-decoration:none;color:inherit}
+.demos a:hover{border-color:var(--azul)}
+.cta{background:var(--suave);text-align:center;max-width:none}
+footer{text-align:center;padding:2rem;font-size:.9rem;opacity:.7}
+</style>
+</head>
+<body>
+<header><strong>Anderson López</strong><a class="btn" data-wa href="#">WhatsApp</a></header>
+<div class="hero">
+  <h1>Tu negocio en Google, con una web que te trae clientes</h1>
+  <p>Hago páginas web para negocios de Ecuador. Rápidas en celular, con tu menú o catálogo y un botón para que te escriban por WhatsApp.</p>
+  <a class="btn" data-wa href="#">Quiero mi web</a>
+</div>
+<section>
+  <h2>Qué recibes</h2>
+  <div class="grid">
+    <div class="card"><b>Lista en 3 días</b>Me envías tu logo y unas fotos del celular; yo me encargo del resto.</div>
+    <div class="card"><b>Se ve bien en celular</b>La mayoría de tus clientes te busca desde el teléfono.</div>
+    <div class="card"><b>Botón de WhatsApp</b>Tus clientes te escriben con un toque, con el mensaje ya armado.</div>
+    <div class="card"><b>Apareces en Google</b>Con tu dirección, horario y mapa para que te encuentren.</div>
+  </div>
+</section>
+<section>
+  <h2>Precios</h2>
+  <div class="grid">
+    <div class="card"><b>Básico</b><div class="precio">$80</div>1 página, WhatsApp, mapa y horarios.</div>
+    <div class="card"><b>Estándar</b><div class="precio">$150</div>Hasta 3 secciones, menú o catálogo, tus colores y logo.</div>
+    <div class="card"><b>Completo</b><div class="precio">$250</div>Todo lo anterior, más Google Maps y redes enlazadas.</div>
+  </div>
+  <p style="margin-top:1rem">Mantenimiento opcional: $10 al mes. Pago 50% al empezar y 50% al entregar.</p>
+</section>
+<section class="demos">
+  <h2>Ejemplos</h2>
+  <a href="../restaurante/"><b>Restaurante</b> Menú, horario y pedidos por WhatsApp</a>
+  <a href="../barberia/"><b>Barbería</b> Servicios, precios y reserva de citas</a>
+  <a href="../tienda/"><b>Tienda de ropa</b> Catálogo con compra por WhatsApp</a>
+</section>
+<section class="cta">
+  <h2>¿Hablamos?</h2>
+  <p style="margin-bottom:1.5rem">Cuéntame de tu negocio y te digo qué paquete te conviene. Sin compromiso.</p>
+  <a class="btn" data-wa href="#">Escribir por WhatsApp</a>
+</section>
+<footer>Anderson López · Páginas web para negocios locales · Ecuador</footer>
+<script>
+/* Pon aquí tu número con código de país, sin + ni espacios. Ejemplo: 593991234567 */
+const WHATSAPP = "";
+const msg = encodeURIComponent("Hola Anderson, quiero una página web para mi negocio");
+document.querySelectorAll("[data-wa]").forEach(a => {
+  if (WHATSAPP) a.href = "https://wa.me/" + WHATSAPP + "?text=" + msg;
+  else a.style.display = "none";
+});
+</script>
+</body>
+</html>
