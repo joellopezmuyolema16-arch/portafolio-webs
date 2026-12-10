@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://joellopezmuyolema16-arch.github.io/portafolio-webs/sitemap.xml
